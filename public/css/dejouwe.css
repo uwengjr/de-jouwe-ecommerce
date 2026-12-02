@@ -1,0 +1,1116 @@
+/* ==========================================================================
+   DÉ JOUWÉ — BASE DESIGN SYSTEM & HOMEPAGE STYLES
+   Palette: Opsi A (Earth-Tone Casual & Streetwear)
+   ========================================================================== */
+
+:root {
+    --dj-offwhite: #F7F7F2;
+    --dj-black: #20221E;
+    --dj-olive: #737A50;
+    --dj-olive-deep: #585E3B;
+    --dj-olive-sage: #8D9469;
+    --dj-stone: #D8D4CA;
+    --dj-stone-light: #EAE7DF;
+    --dj-muted: #6E6F6A;
+
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--dj-offwhite);
+    color: var(--dj-black);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+a:hover {
+    color: var(--dj-olive);
+}
+
+/* Typography Helpers */
+.font-serif-editorial {
+    font-family: var(--font-serif);
+}
+
+.font-sans-clean {
+    font-family: var(--font-sans);
+}
+
+.text-olive {
+    color: var(--dj-olive) !important;
+}
+
+.text-stone {
+    color: var(--dj-stone) !important;
+}
+
+.bg-offwhite {
+    background-color: var(--dj-offwhite) !important;
+}
+
+.bg-stone-soft {
+    background-color: var(--dj-stone-light) !important;
+}
+
+/* Primary & Outline Buttons */
+.btn-dj-primary {
+    background-color: var(--dj-olive);
+    color: var(--dj-offwhite);
+    border: 1px solid var(--dj-olive);
+    border-radius: 0;
+    padding: 0.8rem 2rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: all 0.25s ease;
+}
+
+.btn-dj-primary:hover {
+    background-color: var(--dj-black);
+    border-color: var(--dj-black);
+    color: var(--dj-offwhite);
+}
+
+.btn-dj-outline {
+    background-color: transparent;
+    color: var(--dj-black);
+    border: 1px solid var(--dj-black);
+    border-radius: 0;
+    padding: 0.72rem 1.85rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: all 0.25s ease;
+}
+
+.btn-dj-outline:hover {
+    background-color: var(--dj-olive);
+    border-color: var(--dj-olive);
+    color: var(--dj-offwhite);
+}
+
+/* 1. Minimalist Editorial Navbar (Clean Olive Color Gradient) */
+.dj-navbar {
+    background: linear-gradient(135deg, var(--dj-olive-deep) 0%, var(--dj-olive) 55%, var(--dj-olive-sage) 100%);
+    border-bottom: 1px solid rgba(216, 212, 202, 0.35);
+    padding: 1.25rem 0;
+    transition: padding 0.25s ease;
+}
+
+.dj-brand {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: var(--dj-offwhite);
+}
+
+.dj-brand span {
+    color: var(--dj-stone);
+}
+
+.dj-brand:hover {
+    color: var(--dj-offwhite);
+    opacity: 0.9;
+}
+
+.dj-nav-link {
+    font-size: 0.74rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--dj-offwhite);
+    padding: 0.4rem 0 !important;
+    position: relative;
+}
+
+.dj-nav-link:hover,
+.dj-nav-link.active {
+    color: var(--dj-stone);
+}
+
+.dj-nav-link.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1.5px;
+    background-color: var(--dj-offwhite);
+}
+
+.dj-cart-badge {
+    display: inline-block;
+    background-color: var(--dj-offwhite);
+    color: var(--dj-black);
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 0.1rem 0.45rem;
+    margin-left: 0.25rem;
+    letter-spacing: 0.05em;
+}
+
+.dj-navbar .navbar-toggler {
+    border: 1px solid rgba(247, 247, 242, 0.45);
+    border-radius: 0;
+    padding: 0.35rem 0.6rem;
+}
+
+.dj-navbar .navbar-toggler:focus {
+    box-shadow: none;
+    border-color: var(--dj-offwhite);
+}
+
+.dj-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28247, 247, 242, 0.95%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* 2. Main Content Container */
+.dj-main-wrapper {
+    min-height: 68vh;
+}
+
+/* 3. Editorial Minimalist Footer (Clean Olive Color Gradient) */
+.dj-footer {
+    background: linear-gradient(135deg, var(--dj-olive-sage) 0%, var(--dj-olive) 48%, var(--dj-olive-deep) 100%);
+    color: var(--dj-offwhite);
+    padding-top: 3.5rem;
+    padding-bottom: 2.25rem;
+    margin-top: 4.5rem;
+}
+
+.dj-footer-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-bottom: 3.25rem;
+}
+
+.dj-footer-divider::before,
+.dj-footer-divider::after {
+    content: '';
+    height: 1px;
+    width: 64px;
+    background-color: rgba(247, 247, 242, 0.45);
+}
+
+.dj-footer-tagline-top {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--dj-offwhite);
+    white-space: nowrap;
+}
+
+.dj-footer-brand {
+    font-family: var(--font-serif);
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--dj-offwhite);
+    margin-bottom: 0.5rem;
+}
+
+.dj-footer-brand span {
+    color: var(--dj-stone);
+}
+
+.dj-footer-desc {
+    font-size: 0.85rem;
+    color: var(--dj-offwhite);
+    opacity: 0.9;
+    max-width: 300px;
+    margin-bottom: 0;
+}
+
+.dj-footer-heading {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--dj-stone);
+    margin-bottom: 1rem;
+}
+
+.dj-footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dj-footer-list li {
+    margin-bottom: 0.55rem;
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: var(--dj-offwhite);
+}
+
+.dj-footer-list a:hover {
+    color: var(--dj-stone);
+}
+
+.dj-footer-bottom {
+    border-top: 1px solid rgba(216, 212, 202, 0.3);
+    margin-top: 3rem;
+    padding-top: 1.35rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--dj-stone);
+}
+
+/* ==========================================================================
+   4. HOMEPAGE EDITORIAL SECTIONS (TAHAP 2)
+   ========================================================================== */
+
+/* Hero Section */
+.dj-hero {
+    position: relative;
+    padding: 6rem 0 4.5rem;
+    text-align: center;
+    background: radial-gradient(circle at 50% 35%, rgba(216, 212, 202, 0.38) 0%, rgba(247, 247, 242, 0) 70%);
+    border-bottom: 1px solid var(--dj-stone);
+}
+
+.dj-hero-kicker {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--dj-muted);
+    margin-bottom: 0.35rem;
+}
+
+.dj-hero-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.8rem, 6.5vw, 4.75rem);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    line-height: 1.05;
+    color: var(--dj-black);
+    margin-bottom: 0.65rem;
+}
+
+.dj-hero-subtitle {
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.38em;
+    text-transform: uppercase;
+    color: var(--dj-olive);
+    margin-bottom: 1.5rem;
+}
+
+.dj-hero-lead {
+    max-width: 520px;
+    margin: 0 auto 2.15rem;
+    font-size: 0.92rem;
+    color: var(--dj-muted);
+}
+
+.dj-hero-meta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.25rem;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--dj-stone);
+}
+
+.dj-hero-meta-item {
+    text-align: center;
+}
+
+.dj-hero-meta-label {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--dj-muted);
+}
+
+.dj-hero-meta-value {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--dj-black);
+    margin-top: 0.15rem;
+}
+
+.dj-hero-meta-divider {
+    width: 1px;
+    height: 28px;
+    background-color: var(--dj-stone);
+}
+
+/* Section Headers */
+.dj-section {
+    padding: 5rem 0;
+}
+
+.dj-section-border {
+    border-bottom: 1px solid var(--dj-stone);
+}
+
+.dj-eyebrow {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--dj-olive);
+    margin-bottom: 0.65rem;
+}
+
+.dj-section-heading {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: clamp(1.85rem, 3.5vw, 2.55rem);
+    font-weight: 500;
+    line-height: 1.25;
+    color: var(--dj-black);
+}
+
+/* Editorial Product Cards */
+.dj-product-card {
+    background-color: transparent;
+    transition: transform 0.25s ease;
+}
+
+.dj-product-thumb {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    background-color: var(--dj-stone-light);
+    overflow: hidden;
+    margin-bottom: 1rem;
+    border: 1px solid var(--dj-stone);
+}
+
+.dj-product-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.55s ease;
+}
+
+.dj-product-card:hover .dj-product-thumb img {
+    transform: scale(1.04);
+}
+
+.dj-product-badge {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    background-color: var(--dj-offwhite);
+    color: var(--dj-black);
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.55rem;
+    border: 1px solid var(--dj-stone);
+}
+
+.dj-product-category {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--dj-olive);
+    margin-bottom: 0.2rem;
+}
+
+.dj-product-title {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--dj-black);
+    margin-bottom: 0.25rem;
+}
+
+.dj-product-price {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--dj-muted);
+    margin-bottom: 0.65rem;
+}
+
+.dj-product-link {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--dj-black);
+    padding-bottom: 0.2rem;
+    border-bottom: 1px solid var(--dj-stone);
+}
+
+.dj-product-card:hover .dj-product-link {
+    color: var(--dj-olive);
+    border-bottom-color: var(--dj-olive);
+}
+
+/* Numbered Brand Pillars (3 Columns) */
+.dj-pillar-box {
+    padding: 1.5rem 1rem;
+}
+
+.dj-pillar-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--dj-stone);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--dj-olive);
+    margin-bottom: 1.25rem;
+}
+
+.dj-pillar-title {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--dj-black);
+    margin-bottom: 0.65rem;
+}
+
+.dj-pillar-text {
+    font-size: 0.86rem;
+    color: var(--dj-muted);
+    margin-bottom: 0;
+}
+
+/* Editorial Story & 2x2 Stats Grid */
+.dj-stat-tile {
+    background-color: var(--dj-stone-light);
+    border: 1px solid var(--dj-stone);
+    padding: 1.85rem 1.5rem;
+    height: 100%;
+}
+
+.dj-stat-value {
+    font-family: var(--font-serif);
+    font-size: 2.15rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--dj-black);
+    margin-bottom: 0.4rem;
+}
+
+.dj-stat-label {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--dj-olive);
+}
+
+/* Category Split Cards */
+.dj-category-banner {
+    display: block;
+    background-color: var(--dj-stone-light);
+    border: 1px solid var(--dj-stone);
+    padding: 2.25rem 2rem;
+    transition: all 0.25s ease;
+}
+
+.dj-category-banner:hover {
+    border-color: var(--dj-olive);
+    background-color: var(--dj-offwhite);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+    .dj-navbar .navbar-collapse {
+        padding-top: 1rem;
+        margin-top: 1rem;
+        border-top: 1px solid rgba(247, 247, 242, 0.25);
+    }
+
+    .dj-nav-item {
+        margin-bottom: 0.5rem;
+    }
+
+    .dj-hero {
+        padding: 4.5rem 0 3.5rem;
+    }
+
+    .dj-section {
+        padding: 3.75rem 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .dj-hero-meta {
+        gap: 1.25rem;
+    }
+
+    .dj-footer-divider::before,
+    .dj-footer-divider::after {
+        width: 28px;
+    }
+
+    .dj-footer-tagline-top {
+        font-size: 0.62rem;
+        letter-spacing: 0.16em;
+    }
+}
+
+/* ==========================================================================
+   5. CATALOG & PRODUCT DETAIL STYLES (TAHAP 3)
+   ========================================================================== */
+
+.dj-page-header {
+    padding: 4.25rem 0 3.25rem;
+    background: radial-gradient(circle at 50% 35%, rgba(216, 212, 202, 0.35) 0%, rgba(247, 247, 242, 0) 70%);
+    border-bottom: 1px solid var(--dj-stone);
+}
+
+.dj-page-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.1rem, 4.5vw, 3.25rem);
+    font-weight: 700;
+    color: var(--dj-black);
+    margin-bottom: 0.75rem;
+}
+
+.dj-page-desc {
+    max-width: 540px;
+    margin: 0 auto;
+    font-size: 0.9rem;
+    color: var(--dj-muted);
+}
+
+.dj-filter-tab {
+    display: inline-block;
+    padding: 0.55rem 1.15rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    border: 1px solid var(--dj-stone);
+    background-color: transparent;
+    color: var(--dj-black);
+    transition: all 0.2s ease;
+}
+
+.dj-filter-tab:hover {
+    border-color: var(--dj-olive);
+    color: var(--dj-olive);
+}
+
+.dj-filter-tab.active {
+    background-color: var(--dj-olive);
+    border-color: var(--dj-olive);
+    color: var(--dj-offwhite);
+}
+
+.dj-input {
+    border-radius: 0;
+    border: 1px solid var(--dj-stone);
+    background-color: var(--dj-offwhite);
+    color: var(--dj-black);
+    font-size: 0.84rem;
+    padding: 0.65rem 0.9rem;
+}
+
+.dj-input:focus {
+    border-color: var(--dj-olive);
+    box-shadow: none;
+    background-color: #FFFFFF;
+}
+
+/* Breadcrumb & Product Detail */
+.dj-breadcrumb {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+}
+
+.dj-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+    content: "/";
+    color: var(--dj-muted);
+}
+
+.dj-breadcrumb .breadcrumb-item.active {
+    color: var(--dj-olive);
+}
+
+.dj-detail-image {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    background-color: var(--dj-stone-light);
+    border: 1px solid var(--dj-stone);
+    overflow: hidden;
+}
+
+.dj-detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dj-detail-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--dj-black);
+    margin-bottom: 0.65rem;
+}
+
+.dj-detail-price {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--dj-olive);
+    margin-bottom: 1.5rem;
+}
+
+.dj-detail-desc {
+    font-size: 0.92rem;
+    color: var(--dj-muted);
+    margin-bottom: 1.75rem;
+}
+
+.dj-spec-box {
+    border-top: 1px solid var(--dj-stone);
+}
+
+.dj-spec-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--dj-stone);
+    font-size: 0.82rem;
+}
+
+.dj-spec-label {
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--dj-muted);
+}
+
+.dj-spec-value {
+    font-weight: 500;
+    color: var(--dj-black);
+}
+
+.dj-size-option {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    height: 44px;
+    padding: 0 0.85rem;
+    border: 1px solid var(--dj-stone);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--dj-black);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-check:checked + .dj-size-option {
+    background-color: var(--dj-olive);
+    border-color: var(--dj-olive);
+    color: var(--dj-offwhite);
+}
+
+/* ==========================================================================
+   6. SHOPPING CART & CHECKOUT STYLES (TAHAP 4)
+   ========================================================================== */
+
+.dj-cart-thumb {
+    aspect-ratio: 3 / 4;
+    background-color: var(--dj-stone-light);
+    border: 1px solid var(--dj-stone);
+    overflow: hidden;
+}
+
+.dj-cart-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dj-summary-box {
+    background-color: var(--dj-stone-light);
+    border: 1px solid var(--dj-stone);
+    padding: 2rem 1.75rem;
+}
+
+/* Refined Remove Item Button (Cart) */
+.btn-dj-remove {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    background-color: transparent;
+    color: var(--dj-muted);
+    border: 1px solid var(--dj-stone);
+    border-radius: 0;
+    padding: 0.32rem 0.65rem;
+    font-size: 0.64rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-dj-remove:hover {
+    background-color: #9E3B2B;
+    border-color: #9E3B2B;
+    color: var(--dj-offwhite);
+}
+
+/* ==========================================================================
+   7. ADMIN DASHBOARD & CRUD TABLE STYLES (TAHAP 5)
+   ========================================================================== */
+
+.dj-admin-card {
+    background-color: #FFFFFF;
+    border: 1px solid var(--dj-stone);
+    padding: 1.75rem;
+}
+
+.dj-table thead th {
+    background-color: var(--dj-stone-light);
+    color: var(--dj-black);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--dj-stone);
+    padding: 0.85rem 0.75rem;
+}
+
+.dj-table tbody td {
+    padding: 0.9rem 0.75rem;
+    border-bottom: 1px solid var(--dj-stone);
+    font-size: 0.86rem;
+}
+
+/* ==========================================================================
+   8. ADMIN LEFT SIDEBAR LAYOUT
+   ========================================================================== */
+
+.dj-admin-shell {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--dj-offwhite);
+}
+
+.dj-admin-sidebar {
+    width: 265px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, var(--dj-olive-deep) 0%, var(--dj-olive) 55%, var(--dj-olive-sage) 100%);
+    color: var(--dj-offwhite);
+    border-right: 1px solid rgba(216, 212, 202, 0.35);
+    z-index: 1040;
+}
+
+.dj-sidebar-brand {
+    padding: 1.75rem 1.5rem 1.35rem;
+    border-bottom: 1px solid rgba(247, 247, 242, 0.2);
+}
+
+.dj-sidebar-subtitle {
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    color: var(--dj-stone);
+    margin-top: 0.35rem;
+}
+
+.dj-sidebar-menu {
+    padding: 1.5rem 0;
+    flex-grow: 1;
+}
+
+.dj-sidebar-section-label {
+    padding: 0 1.5rem;
+    margin-bottom: 0.65rem;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--dj-stone);
+    opacity: 0.85;
+}
+
+.dj-sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.8rem 1.5rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    color: var(--dj-offwhite);
+    border-left: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.dj-sidebar-link:hover {
+    background-color: rgba(247, 247, 242, 0.1);
+    color: var(--dj-offwhite);
+}
+
+.dj-sidebar-link.active {
+    background-color: rgba(247, 247, 242, 0.16);
+    border-left-color: var(--dj-offwhite);
+    color: var(--dj-offwhite);
+}
+
+.dj-sidebar-footer {
+    padding: 1.25rem 1.5rem 1.5rem;
+    border-top: 1px solid rgba(247, 247, 242, 0.2);
+}
+
+.dj-admin-workspace {
+    flex-grow: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.dj-admin-topbar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid var(--dj-stone);
+    padding: 0.9rem 0;
+}
+
+.dj-admin-main {
+    flex-grow: 1;
+}
+
+.dj-admin-footer {
+    border-top: 1px solid var(--dj-stone);
+    background-color: var(--dj-stone-light);
+    padding: 1rem 0;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--dj-muted);
+}
+
+.dj-sidebar-backdrop {
+    display: none;
+}
+
+@media (max-width: 991.98px) {
+    .dj-admin-sidebar {
+        position: fixed;
+        left: -275px;
+        top: 0;
+        bottom: 0;
+        transition: left 0.25s ease;
+    }
+
+    .dj-admin-sidebar.show {
+        left: 0;
+    }
+
+    .dj-sidebar-backdrop.show {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background-color: rgba(32, 34, 30, 0.45);
+        z-index: 1035;
+    }
+}
+
+/* ==========================================================================
+   9. SIZE GUIDE POP-UP MODAL STYLES
+   ========================================================================== */
+
+.btn-dj-size-guide {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--dj-olive);
+    padding: 0 0 2px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--dj-olive);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-dj-size-guide:hover {
+    color: var(--dj-black);
+    border-bottom-color: var(--dj-black);
+}
+
+.dj-modal-content {
+    background-color: var(--dj-offwhite);
+    border: 1px solid var(--dj-stone);
+    border-radius: 0;
+}
+
+.dj-modal-header {
+    background-color: var(--dj-stone-light);
+    border-bottom: 1px solid var(--dj-stone);
+    padding: 1.35rem 1.5rem;
+}
+
+.dj-modal-tabs {
+    border-bottom: 1px solid var(--dj-stone);
+    gap: 0.5rem;
+}
+
+.dj-modal-tabs .nav-link {
+    border-radius: 0;
+    border: 1px solid var(--dj-stone);
+    border-bottom: none;
+    background-color: transparent;
+    color: var(--dj-muted);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    padding: 0.65rem 1.15rem;
+}
+
+.dj-modal-tabs .nav-link:hover {
+    color: var(--dj-black);
+    border-color: var(--dj-olive);
+}
+
+.dj-modal-tabs .nav-link.active {
+    background-color: var(--dj-olive);
+    border-color: var(--dj-olive);
+    color: var(--dj-offwhite);
+}
+
+.dj-size-table thead th {
+    background-color: var(--dj-stone-light);
+    color: var(--dj-black);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    border-bottom: 1px solid var(--dj-stone);
+    padding: 0.8rem 0.75rem;
+}
+
+.dj-size-table tbody td {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid var(--dj-stone);
+    font-size: 0.84rem;
+    padding: 0.75rem;
+}
+
+/* ==========================================================================
+   10. REVENUE BANNER & PRINT INVOICE STYLES
+   ========================================================================== */
+
+.dj-revenue-banner {
+    background: linear-gradient(135deg, var(--dj-olive-deep) 0%, var(--dj-olive) 65%, var(--dj-olive-sage) 100%);
+    border: 1px solid var(--dj-olive-deep);
+    padding: 1.75rem 2rem;
+    color: var(--dj-offwhite);
+}
+
+@media print {
+    body {
+        background-color: #FFFFFF !important;
+        color: #000000 !important;
+    }
+
+    .dj-navbar,
+    .dj-footer,
+    .dj-admin-sidebar,
+    .dj-admin-topbar,
+    .dj-admin-footer,
+    .dj-page-header,
+    .no-print {
+        display: none !important;
+    }
+
+    .dj-admin-shell,
+    .dj-admin-workspace,
+    .dj-admin-main,
+    .dj-section {
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .dj-invoice-sheet {
+        border: 1px solid #CCCCCC !important;
+        background-color: #FFFFFF !important;
+        box-shadow: none !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+}
+
+/* ==========================================================================
+   REGION & CURRENCY PILL MODAL
+   ========================================================================== */
+.dj-pill-select-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1.5px solid #D8D3CA;
+    border-radius: 14px;
+    padding: 10px 14px;
+    background-color: #FFFFFF;
+    transition: border-color 0.2s ease;
+}
+
+.dj-pill-select-wrap:focus-within {
+    border-color: #1A1A18;
+}
+
+.dj-pill-select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #1A1A18;
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+
