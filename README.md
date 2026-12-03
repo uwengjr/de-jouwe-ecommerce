@@ -45,8 +45,8 @@ Aplikasi menggunakan basis data relasional **MySQL** dengan struktur tabel utama
 
 1. **Clone repositori ini**
    ```bash
-   git clone <URL_REPOSITORY_GITHUB_KALIAN>
-   cd de-jouwe
+   git clone [https://github.com/uwengjr/de-jouwe-ecommerce.git](https://github.com/uwengjr/de-jouwe-ecommerce.git)
+   cd de-jouwe-ecommerce
    ```
 
 2. **Install dependensi PHP menggunakan Composer**
@@ -85,8 +85,8 @@ Aplikasi menggunakan basis data relasional **MySQL** dengan struktur tabel utama
    ```bash
    php artisan serve
    ```
-   - **Akses Halaman Toko Publik:** `[http://127.0.0.1:8000](http://127.0.0.1:8000)`
-   - **Akses Halaman Login Admin:** `[http://127.0.0.1:8000/admin/login](http://127.0.0.1:8000/admin/login)`
+- **Akses Halaman Toko Publik:** `http://127.0.0.1:8000`
+- **Akses Halaman Login Admin:** `http://127.0.0.1:8000/admin/login`
 
 ### Akun Login Administrator (Default Seeder)
 - **Email:** `admin@dejouwe.id`
@@ -96,7 +96,7 @@ Aplikasi menggunakan basis data relasional **MySQL** dengan struktur tabel utama
 
 ## Identitas Anggota Kelompok & Pembagian Tugas
 
-- **Kelas:** [IF-1]
+- **Kelas:** IF-1
 
 | Nama Lengkap | NIM | Pembagian Tugas |
 | :--- | :--- | :--- |
